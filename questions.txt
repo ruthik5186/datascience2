@@ -1,0 +1,5 @@
+Q1. After extracting and cleaning the records, how many records are available for analysis?
+Q2. How many records belong to each department?
+Q3. What is the average internal examination mark?
+Q4. Which department has the highest average internal examination mark?
+Q5. Create a bar chart showing the average internal examination mark of each department. Which department has the highest average?
